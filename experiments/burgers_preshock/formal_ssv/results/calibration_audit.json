@@ -1,0 +1,26 @@
+{
+  "train": {
+    "source_sha256": "c7f30f9d2766d46be13ab40329f69e033057492ed3a087fe0a75fe01243fbde9",
+    "cache_sha256": "eb44beff948afffed300d300b268f4a7b683b769d80c57fd48ffe0301a09fd08",
+    "ic": 96,
+    "rows": 658,
+    "missing": [],
+    "bend_counts": {
+      "('random', 0, 'ok')": 516,
+      "('random', 1, 'ok')": 516,
+      "('release', 0, 'ok')": 330,
+      "('release', 1, 'ok')": 320,
+      "('release', 1, 'unresolved_levels')": 4,
+      "('rival', 0, 'ok')": 144,
+      "('rival', 1, 'ok')": 144
+    }
+  },
+  "valid": {
+    "source_sha256": "5b056fe73c7a71afe79fa12bddad0252d7880fd64347259ff08cc8d7282e0dae",
+    "cache_sha256": "7e30aeb0805e5b5eb02b39c1844e6266bc77a41825fdcdb60c190d7f21a207d0",
+    "ic": 32,
+    "rows": 113,
+    "missing": [],
+    "bend_counts": {}
+  }
+}

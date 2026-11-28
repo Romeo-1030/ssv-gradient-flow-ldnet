@@ -1,0 +1,72 @@
+{
+  "seed": 851902,
+  "numpy_rng": "default_rng/PCG64",
+  "counts": {
+    "random": 96,
+    "rival": 32,
+    "mixture": 48
+  },
+  "sources": {
+    "random_and_rival": "../observations.py",
+    "unit_mass_mixture_distribution": "https://github.com/Romeo-1030/ssv-gradient-flow-ldnet/tree/d2fbbc9a6a0acad41f0518c56f24c38a5087b12a/experiments/two_gaussian_gamma4",
+    "mixture_description": "Fresh independent draws from the camera-ready family, not members of its original 24-case test split."
+  },
+  "families": {
+    "random": "mid U(-.45,.45), separation U(.45,4.2), each sigma U(.45,.75), amplitude U(.75,1.25)",
+    "rival": "mid U(-.45,.45), separation U(3.5,4.2), sigmas U(.48,.68), A/sigma = r times (1,1+delta), r U(1.55,1.82), delta U(-.002,.002)",
+    "mixture": "mass 1, p U(.25,.75), each sigma U(.5,1.5), centroid C U(-1,1), separation d U(0,6), centers C-(1-p)d and C+pd"
+  },
+  "times": [
+    0.04,
+    0.1,
+    0.16
+  ],
+  "grid": {
+    "min": -6.0,
+    "max": 6.0,
+    "n": 1025
+  },
+  "family_max_t3_compression_bound": {
+    "random": 0.5391383641890075,
+    "rival": 0.3535966996728543,
+    "mixture": 0.15486126369225175
+  },
+  "source_hashes": {
+    "observations.py": "fab4d5aaef66210c00ebfb27661b9cda7a5d8879eadfaead31bad96f580c8236",
+    "lock_data.py": "c790bfd8d1c4c6ef426459642549c646f0e0dd41e6955ed1a918c5ef65194559"
+  },
+  "observation_fields": [
+    "x",
+    "times",
+    "ids",
+    "frames"
+  ],
+  "prior_archive_checks": {
+    "calibration_train": {
+      "relative_to_burgers": "signed_ssv/results/train.npz",
+      "sha256": "c7f30f9d2766d46be13ab40329f69e033057492ed3a087fe0a75fe01243fbde9",
+      "n": 96,
+      "shared_ids": 0,
+      "shared_first_frame_sha256": 0
+    },
+    "calibration_valid": {
+      "relative_to_burgers": "signed_ssv/results/valid.npz",
+      "sha256": "5b056fe73c7a71afe79fa12bddad0252d7880fd64347259ff08cc8d7282e0dae",
+      "n": 32,
+      "shared_ids": 0,
+      "shared_first_frame_sha256": 0
+    },
+    "historical_test": {
+      "relative_to_burgers": "results/three_frames.npz",
+      "sha256": "eb17e91bbba9b904974430abca16bcad1b4711a58d27cea4de8905631ba233c8",
+      "n": 88,
+      "shared_ids": 0,
+      "shared_first_frame_sha256": 0
+    }
+  },
+  "locked_sha256": {
+    "three_frames.npz": "b521df2feb8bf17f71340ed1f6550cd64d41b8767565637400d36dc750bc6fef",
+    "private_initials.json": "16eecf8a467cac419bc70823d2408fdf59b9c715d40b6778fce252f69d1e43b5"
+  },
+  "event_or_future_values_generated": false
+}

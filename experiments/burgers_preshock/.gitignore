@@ -1,0 +1,2 @@
+# Include the checkpoints used by the published Burgers experiments.
+!*.pt

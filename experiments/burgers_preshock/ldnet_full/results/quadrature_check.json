@@ -1,0 +1,26 @@
+{
+  "raw": {
+    "train": {
+      "rows": 9,
+      "max_scaled_loss_difference": 4.597810132622726e-08,
+      "max_scaled_gradient_difference": 1.2123252872697776e-06
+    },
+    "valid": {
+      "rows": 9,
+      "max_scaled_loss_difference": 2.6320529755707867e-08,
+      "max_scaled_gradient_difference": 2.436494469293393e-06
+    }
+  },
+  "ssv": {
+    "train": {
+      "rows": 9,
+      "max_scaled_loss_difference": 6.86147458850428e-08,
+      "max_scaled_gradient_difference": 9.66869492913247e-07
+    },
+    "valid": {
+      "rows": 9,
+      "max_scaled_loss_difference": 5.879768494310156e-08,
+      "max_scaled_gradient_difference": 4.5033979745312536e-07
+    }
+  }
+}

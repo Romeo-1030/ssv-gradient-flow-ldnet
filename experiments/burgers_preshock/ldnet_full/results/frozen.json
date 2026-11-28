@@ -1,0 +1,31 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "checkpoints": {
+    "raw/seed0.pt": "d6b7aa8e1cb29c43cb61966e72ee8ac5b3716b27803fa1acdd9b5be899b2c7d9",
+    "raw/seed1.pt": "3502a79dd3808bf4af2ab699e93c90259448d40bf93365e983e9f024fa1c3818",
+    "raw/seed2.pt": "3a81f79bdf82f55dbe1dca8b15e9a5fc8409f5ed1b7da5653a81b1373e118e13",
+    "raw/seed3.pt": "699eeea6cf31b0f837ec62d54e37eb0adc30553a508f425354ece67dcc6bb048",
+    "ssv/seed0.pt": "ac2c39d53ef8209da7252172211263b8794bba8c807b3dff7661688a1fec9774",
+    "ssv/seed1.pt": "e3d8fe5677c05e005ae31c659c52d84b1f0ec73cfa028521b4f7ee48cc0d0f1d",
+    "ssv/seed2.pt": "433436827bd6bc4a2b0735173edcc6bf6fbea1670507d66b73fa2fd4374e9136",
+    "ssv/seed3.pt": "f1ae101df7f13753c15ce5dcbb61987f38c78b93cd3a42b37f7f79611d568581"
+  },
+  "sources": {
+    "model_full.py": "367461dda4f43818a4b54cb8f80b25ae55f55135b7e8dca916e6e98b11a0b1ce",
+    "full_train.py": "57356b583d00028545ebcd7a646e47820dca0d4bfd995706bdf2bb841552ddc9",
+    "observed.py": "c04fefc51f333d1efa9cd52f34dccf3a0dcf9a03d44516e9e2c62eb069cc23c7",
+    "PROTOCOL.md": "82ceaca5105aa494941d4b6d2d24e77345862b5791f5bd323d91d690f1ca3a3e",
+    "ldnet_dual/model.py": "c4800a3f18e7d98dc75ad76be7d6555e1776423d9a691162a8746c07820cab05",
+    "calib_train.npz": "50dc310335db744e3fbfb921e1c08db4a4ff10917055c37fcdf9586ea229369b",
+    "calib_valid.npz": "28ba06f2f1f12c24fe98653412c06fd8606ae5bb3d87d92fbf4feebf8b88baff"
+  },
+  "test_sha256": "23a7d95d8e3087863f5d9fa52df6b62c265479f3a66734eb37a80a138f8f6be3",
+  "data_manifest_sha256": "d2d790e0435c9b78401b4a171b889179f6a1d10fdbdcd9b3f9f313de2c7ffada",
+  "device": "cuda",
+  "torch": "2.11.0+cu128"
+}

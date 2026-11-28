@@ -1,0 +1,37 @@
+{
+  "seed": 482719,
+  "release_private_ic_sha256": "f2fa035384af43bc52be4eccca88de4df3554358dcd61625bf5619e5df4c883f",
+  "counts": {
+    "train": {
+      "random": 48,
+      "rival": 12,
+      "release": 36
+    },
+    "valid": {
+      "random": 16,
+      "rival": 4,
+      "release": 12
+    }
+  },
+  "time_grid": [
+    0.04,
+    0.1,
+    0.16
+  ],
+  "x": [
+    -6,
+    6,
+    1025
+  ],
+  "archives_sha256": {
+    "train.npz": "c7f30f9d2766d46be13ab40329f69e033057492ed3a087fe0a75fe01243fbde9",
+    "valid.npz": "5b056fe73c7a71afe79fa12bddad0252d7880fd64347259ff08cc8d7282e0dae"
+  },
+  "observation_fields": [
+    "x",
+    "times",
+    "ids",
+    "frames"
+  ],
+  "test": "Original, unchanged ../results/three_frames.npz (48 random, 16 rival, 24 release)."
+}

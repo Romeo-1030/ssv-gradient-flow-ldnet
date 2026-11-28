@@ -1,0 +1,5 @@
+# The frozen scorer verifies the original bytes of source, inputs and results.
+* -text
+*.pt binary
+*.npz binary
+*.png binary
